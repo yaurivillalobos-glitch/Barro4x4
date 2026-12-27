@@ -1,0 +1,1 @@
+{"name":"barro-4x4-servidor","version":"4.0.0","private":true,"description":"Servidor autoritativo de Barro 4x4","main":"servidor.js","scripts":{"start":"node servidor.js"},"engines":{"node":">=18"}}
